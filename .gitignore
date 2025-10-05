@@ -1,0 +1,23 @@
+# dependencies
+node_modules
+.pnpm-store
+
+# builds
+dist
+build
+.vite
+coverage
+*.log
+
+# env / secrets
+.env
+.env.*
+!.env.example
+
+# editor stuff
+.vscode
+.idea
+.DS_Store
+
+# OS
+Thumbs.db
